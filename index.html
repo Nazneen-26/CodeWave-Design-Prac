@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CodeWave</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+body{font-family:'Inter',sans-serif}
+@keyframes slideDown{from{transform:translateY(-8px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes fadeUp{0%{transform:translateY(12px);opacity:0}100%{transform:translateY(0);opacity:1}}
+.cw-card{animation:fadeUp 0.45s ease-out forwards;opacity:0}
+.cw-social-icon:focus{outline:2px solid white;outline-offset:4px}
+</style>
+</head>
+<body class="text-gray-900">
+
+<nav class="cw-nav bg-white shadow-sm fixed w-full top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<a href="#" class="cw-brand text-2xl font-bold hover:opacity-85 transition duration-300">CodeWave</a>
+<div class="hidden md:flex space-x-8">
+<a href="#" class="cw-link text-gray-700 hover:text-gray-900 transition duration-300">Home</a>
+<a href="#" class="cw-link text-gray-700 hover:text-gray-900 transition duration-300">About</a>
+<a href="#" class="cw-link text-gray-700 hover:text-gray-900 transition duration-300">Service</a>
+<a href="#" class="cw-link text-gray-700 hover:text-gray-900 transition duration-300">Contact</a>
+</div>
+<button id="cw-toggle" aria-label="Open menu" class="md:hidden focus:outline-none">
+<svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+</svg>
+</button>
+</div>
+<div id="cw-mobile-menu" class="hidden bg-white border-t">
+<a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 transition duration-300">Home</a>
+<a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 transition duration-300">About</a>
+<a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 transition duration-300">Service</a>
+<a href="#" class="block px-4 py-3 text-gray-700 hover:bg-gray-50 transition duration-300">Contact</a>
+</div>
+</div>
+</nav>
+
+<script>
+const toggle=document.getElementById('cw-toggle'),menu=document.getElementById('cw-mobile-menu')
+toggle.addEventListener('click',()=>{menu.classList.contains('hidden')?(menu.classList.remove('hidden'),menu.classList.add('block','animate-[slideDown_0.35s_ease-out]')):(menu.classList.add('hidden'),menu.classList.remove('block','animate-[slideDown_0.35s_ease-out]'))})
+</script>
+
+<section class="cw-hero w-full min-h-screen flex items-center justify-center bg-gray-50 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center text-center lg:text-left">
+<div class="space-y-6">
+<h1 class="text-5xl sm:text-6xl font-extrabold leading-tight">Build the future of the web</h1>
+<p class="text-lg sm:text-xl text-gray-700 max-w-xl mx-auto lg:mx-0">
+Create modern, fast, and scalable experiences that define the next generation of the web.
+</p>
+<div class="flex justify-center lg:justify-start">
+<a href="#" class="cw-btn bg-gray-900 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-gray-800 hover:scale-[1.03] transition-all duration-300">Get Started</a>
+</div>
+</div>
+<div class="flex justify-center">
+<img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=800" alt="Web development workspace" class="w-full max-w-2xl rounded-2xl shadow-md hover:shadow-lg transition-all duration-300"/>
+</div>
+</div>
+</section>
+
+<section class="cw-services py-24 bg-white px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto text-center mb-16">
+<h2 class="text-4xl font-extrabold">Our Services</h2>
+<p class="text-lg text-gray-700 mt-4 max-w-2xl mx-auto">
+Powering ideas with scalable and user-focused digital engineering.
+</p>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-8">
+<div class="cw-card p-6 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300" style="animation-delay:0.05s">
+<div class="flex justify-center mb-5">
+<svg class="w-10 h-10 text-gray-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v8a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM7 20h10M12 16v4"/>
+</svg>
+</div>
+<h3 class="text-2xl font-bold">Web Development</h3>
+<p class="text-gray-700 mt-3 text-base">Responsive, fast, and secure websites built with modern frameworks and clean architectures.</p>
+</div>
+
+<div class="cw-card p-6 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300" style="animation-delay:0.10s">
+<div class="flex justify-center mb-5">
+<svg class="w-10 h-10 text-gray-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16M9 6v12M15 6v12"/>
+</svg>
+</div>
+<h3 class="text-2xl font-bold">UI/UX Design</h3>
+<p class="text-gray-700 mt-3 text-base">Human-centered interfaces with meaningful micro-interactions and accessible visual systems.</p>
+</div>
+
+<div class="cw-card p-6 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300" style="animation-delay:0.15s">
+<div class="flex justify-center mb-5">
+<svg class="w-10 h-10 text-gray-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" d="M8 9h8M8 13h4M16 3H8a2 2 0 00-2 2v14a2 2 0 002 2h8a2 2 0 002-2V5a2 2 0 00-2-2z"/>
+</svg>
+</div>
+<h3 class="text-2xl font-bold">API Integration</h3>
+<p class="text-gray-700 mt-3 text-base">Seamless connection of third-party and custom APIs for real-time and reliable data exchange.</p>
+</div>
+
+<div class="cw-card p-6 border border-gray-200 rounded-2xl shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300" style="animation-delay:0.20s">
+<div class="flex justify-center mb-5">
+<svg class="w-10 h-10 text-gray-900" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16M4 12h16"/>
+</svg>
+</div>
+<h3 class="text-2xl font-bold">Database Solutions</h3>
+<p class="text-gray-700 mt-3 text-base">Structured, optimized, and scalable storage systems with secure query design and indexing.</p>
+</div>
+</div>
+</section>
+
+<section class="cw-contact py-24 bg-gray-50 px-4 sm:px-6 lg:px-8 flex justify-center">
+<div class="w-full max-w-3xl bg-white p-8 sm:p-10 rounded-2xl shadow-sm hover:shadow-md transition duration-300">
+<div class="text-center mb-10">
+<h2 class="text-4xl font-extrabold">Get in Touch</h2>
+<p class="text-lg text-gray-700 mt-3">Have a project? Let’s build something amazing together.</p>
+</div>
+<form class="grid grid-cols-1 gap-6 text-left">
+<div>
+<label class="block font-semibold mb-2 text-base">Name</label>
+<input type="text" class="cw-input w-full px-4 py-3 border border-gray-900 rounded-xl bg-gray-50 focus:ring-2 ring-gray-900 hover:border-gray-700 transition duration-300"/>
+</div>
+<div>
+<label class="block font-semibold mb-2 text-base">Email</label>
+<input type="email" class="cw-input w-full px-4 py-3 border border-gray-900 rounded-xl bg-gray-50 focus:ring-2 ring-gray-900 hover:border-gray-700 transition duration-300"/>
+</div>
+<div>
+<label class="block font-semibold mb-2 text-base">Phone</label>
+<input type="tel" class="cw-input w-full px-4 py-3 border border-gray-900 rounded-xl bg-gray-50 focus:ring-2 ring-gray-900 hover:border-gray-700 transition duration-300"/>
+</div>
+<div>
+<label class="block font-semibold mb-2 text-base">Service</label>
+<select class="cw-input w-full px-4 py-3 border border-gray-900 rounded-xl bg-gray-50 focus:ring-2 ring-gray-900 hover:border-gray-700 transition duration-300">
+<option>Web</option><option>UI/UX</option><option>API</option><option>Database</option>
+</select>
+</div>
+<div>
+<label class="block font-semibold mb-2 text-base">Message</label>
+<textarea rows="5" class="cw-input w-full px-4 py-3 border border-gray-900 rounded-xl bg-gray-50 focus:ring-2 ring-gray-900 hover:border-gray-700 transition duration-300"></textarea>
+</div>
+<div class="flex justify-center mt-4">
+<button type="submit" class="cw-submit bg-gray-900 text-white px-8 py-4 rounded-xl text-lg font-bold hover:bg-gray-800 hover:scale-[1.02] transition-all duration-300 w-full sm:w-auto">Submit</button>
+</div>
+</form>
+</div>
+</section>
+
+<footer class="cw-footer bg-gray-900 text-white pt-16 pb-8 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+<div class="space-y-4">
+<h3 class="text-3xl font-extrabold">CodeWave</h3>
+<p class="text-base text-gray-300">Building clean, responsive, and future-ready digital experiences.</p>
+<div class="flex justify-center md:justify-start space-x-5 pt-2">
+<a href="#" aria-label="GitHub" class="text-gray-300 hover:text-white hover:scale-110 transition duration-300">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.31c0 4.58 2.87 8.45 6.84 9.82.5.1.66-.22.66-.49v-1.74c-2.79.61-3.37-1.38-3.37-1.38-.45-1.19-1.1-1.51-1.1-1.51-.9-.63.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.54 2.34 1.11 2.9.83.1-.66.34-1.11.61-1.36-2.24-.26-4.58-1.16-4.58-5.18 0-1.15.39-2.07 1.03-2.79-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.76 1.05a9.4 9.4 0 012.52-.35c.84 0 1.73.13 2.52.35 1.92-1.32 2.76-1.05 2.76-1.05.55 1.42.2 2.47.1 2.73.65.72 1.03 1.64 1.03 2.8 0 4.02-2.34 4.92-4.58 5.18.34.3.66.92.66 1.84v2.73c0 .27.16.59.66.49A10.2 10.2 0 0022 12.3C22 6.58 17.52 2 12 2z"/></svg>
+</a>
+<a href="#" aria-label="Instagram" class="text-gray-300 hover:text-white hover:scale-110 transition duration-300">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5C19.9 2 22 4.1 22 7.75v8.5C22 19.9 19.9 22 16.25 22h-8.5C4.1 22 2 19.9 2 16.25v-8.5C2 4.1 4.1 2 7.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5a4.25 4.25 0 004.25 4.25h8.5a4.25 4.25 0 004.25-4.25v-8.5a4.25 4.25 0 00-4.25-4.25h-8.5zm4.25 3.25a5.5 5.5 0 110 11 5.5 5.5 0 010-11zm0 1.5a4 4 0 100 8 4 4 0 000-8zm5.75-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/></svg>
+</a>
+<a href="#" aria-label="LinkedIn" class="text-gray-300 hover:text-white hover:scale-110 transition duration-300">
+<svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M6.94 5.5A1.44 1.44 0 116.94 8.4 1.44 1.44 0 016.94 5.5zM5.5 9.5H8.4V20H5.5V9.5zM11.5 9.5h2.8v1.5h.04c.38-.72 1.32-1.48 2.72-1.48 2.9 0 3.44 1.9 3.44 4.38V20h-2.9v-6.13c0-1.45-.03-3.32-2.03-3.32-2.03 0-2.34 1.58-2.34 3.22V20h-2.9V9.5z"/></svg>
+</a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="text-xl font-bold">Quick Links</h4>
+<ul class="space-y-3 text-base text-gray-300">
+<li><a href="#" class="hover:text-white transition duration-300">Home</a></li>
+<li><a href="#" class="hover:text-white transition duration-300">About</a></li>
+<li><a href="#" class="hover:text-white transition duration-300">Service</a></li>
+<li><a href="#" class="hover:text-white transition duration-300">Contact</a></li>
+</ul>
+</div>
+<div class="flex items-center justify-center md:justify-end">
+<p class="text-base text-gray-300">© 2025 CodeWave. All rights reserved.</p>
+</div>
+</div>
+<div class="border-t border-gray-700 mt-14 pt-6 text-center">
+<p class="text-sm text-gray-400">Made with dedication and modern web standards.</p>
+</div>
+</footer>
+
+</body>
+</html>
